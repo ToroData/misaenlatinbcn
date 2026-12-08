@@ -1,0 +1,1167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Misa en latin BCN//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Misa en latín BCN
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261207-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Madrid:20261207T070000
+DTEND;TZID=Europe/Madrid:20261207T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Ambrosio\, Obispo\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Madrid:20261208T070000
+DTEND;TZID=Europe/Madrid:20261208T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Inmaculada Concepción de la Bienaventurada Virgen María\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T070000
+DTEND;TZID=Europe/Madrid:20261209T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles en la semana II de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-1930-III@misaenlatinbcn.com
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T193000
+DTEND;TZID=Europe/Madrid:20261209T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles en la semana II de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T070000
+DTEND;TZID=Europe/Madrid:20261210T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves en la semana II de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T070000
+DTEND;TZID=Europe/Madrid:20261211T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Dámaso\, Papa y Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Madrid:20261212T070000
+DTEND;TZID=Europe/Madrid:20261212T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado en la semana II de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-1000-II@misaenlatinbcn.com
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Madrid:20261213T100000
+DTEND;TZID=Europe/Madrid:20261213T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-1030-IV@misaenlatinbcn.com
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Madrid:20261213T103000
+DTEND;TZID=Europe/Madrid:20261213T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-1230-III@misaenlatinbcn.com
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Madrid:20261213T123000
+DTEND;TZID=Europe/Madrid:20261213T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261214T070000
+DTEND;TZID=Europe/Madrid:20261214T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Lunes en la semana III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Madrid:20261215T070000
+DTEND;TZID=Europe/Madrid:20261215T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Madrid:20261216T070000
+DTEND;TZID=Europe/Madrid:20261216T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles de Témporas de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-1930-III@misaenlatinbcn.com
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Madrid:20261216T193000
+DTEND;TZID=Europe/Madrid:20261216T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles de Témporas de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Madrid:20261217T070000
+DTEND;TZID=Europe/Madrid:20261217T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves en la semana III de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Madrid:20261218T070000
+DTEND;TZID=Europe/Madrid:20261218T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Viernes de Témporas de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Madrid:20261219T070000
+DTEND;TZID=Europe/Madrid:20261219T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado de Témporas de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-1000-II@misaenlatinbcn.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Madrid:20261220T100000
+DTEND;TZID=Europe/Madrid:20261220T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-1030-IV@misaenlatinbcn.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Madrid:20261220T103000
+DTEND;TZID=Europe/Madrid:20261220T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-1230-III@misaenlatinbcn.com
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Madrid:20261220T123000
+DTEND;TZID=Europe/Madrid:20261220T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261221T070000
+DTEND;TZID=Europe/Madrid:20261221T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Tomás\, Apóstol\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Madrid:20261222T070000
+DTEND;TZID=Europe/Madrid:20261222T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20261223T070000
+DTEND;TZID=Europe/Madrid:20261223T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles en la semana IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-1930-III@misaenlatinbcn.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20261223T193000
+DTEND;TZID=Europe/Madrid:20261223T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles en la semana IV de Adviento\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261224T070000
+DTEND;TZID=Europe/Madrid:20261224T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Vigilia de la Natividad del Señor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Madrid:20261225T070000
+DTEND;TZID=Europe/Madrid:20261225T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Natividad del Señor\, en la noche\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T070000
+DTEND;TZID=Europe/Madrid:20261226T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Esteban\, Protomártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-1000-II@misaenlatinbcn.com
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T100000
+DTEND;TZID=Europe/Madrid:20261227T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo dentro de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-1030-IV@misaenlatinbcn.com
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T103000
+DTEND;TZID=Europe/Madrid:20261227T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo dentro de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-1230-III@misaenlatinbcn.com
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T123000
+DTEND;TZID=Europe/Madrid:20261227T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo dentro de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Madrid:20261228T070000
+DTEND;TZID=Europe/Madrid:20261228T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Ss. Inocentes\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Madrid:20261229T070000
+DTEND;TZID=Europe/Madrid:20261229T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día V de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Madrid:20261230T070000
+DTEND;TZID=Europe/Madrid:20261230T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día VI de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-1930-III@misaenlatinbcn.com
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Madrid:20261230T193000
+DTEND;TZID=Europe/Madrid:20261230T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Día VI de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-0700-IV@misaenlatinbcn.com
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Madrid:20261231T070000
+DTEND;TZID=Europe/Madrid:20261231T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día VII de la Octava de Navidad\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T070000
+DTEND;TZID=Europe/Madrid:20270101T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Circuncisión del Señor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Madrid:20270102T070000
+DTEND;TZID=Europe/Madrid:20270102T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sanctæ Mariæ Sabbato\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1000-II@misaenlatinbcn.com
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Madrid:20270103T100000
+DTEND;TZID=Europe/Madrid:20270103T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Santísimo Nombre de Jesús\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Madrid:20270103T103000
+DTEND;TZID=Europe/Madrid:20270103T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Santísimo Nombre de Jesús\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-1230-III@misaenlatinbcn.com
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Madrid:20270103T123000
+DTEND;TZID=Europe/Madrid:20270103T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Santísimo Nombre de Jesús\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=Europe/Madrid:20270104T070000
+DTEND;TZID=Europe/Madrid:20270104T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 4 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Madrid:20270105T070000
+DTEND;TZID=Europe/Madrid:20270105T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 5 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Madrid:20270106T070000
+DTEND;TZID=Europe/Madrid:20270106T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Epifanía del Señor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-1930-III@misaenlatinbcn.com
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Madrid:20270106T193000
+DTEND;TZID=Europe/Madrid:20270106T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Epifanía del Señor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Madrid:20270107T070000
+DTEND;TZID=Europe/Madrid:20270107T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 7 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T070000
+DTEND;TZID=Europe/Madrid:20270108T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 8 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T070000
+DTEND;TZID=Europe/Madrid:20270109T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sanctæ Mariæ Sabbato\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-1000-II@misaenlatinbcn.com
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Madrid:20270110T100000
+DTEND;TZID=Europe/Madrid:20270110T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Sagrada Familia de Jesús\, María y José\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Madrid:20270110T103000
+DTEND;TZID=Europe/Madrid:20270110T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sagrada Familia de Jesús\, María y José\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-1230-III@misaenlatinbcn.com
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Madrid:20270110T123000
+DTEND;TZID=Europe/Madrid:20270110T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Sagrada Familia de Jesús\, María y José\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=Europe/Madrid:20270111T070000
+DTEND;TZID=Europe/Madrid:20270111T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 11 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=Europe/Madrid:20270112T070000
+DTEND;TZID=Europe/Madrid:20270112T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Día 12 de enero\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=Europe/Madrid:20270113T070000
+DTEND;TZID=Europe/Madrid:20270113T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Conmemoración del Bautismo de Nuestro Señor Jesucristo\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-1930-III@misaenlatinbcn.com
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=Europe/Madrid:20270113T193000
+DTEND;TZID=Europe/Madrid:20270113T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Conmemoración del Bautismo de Nuestro Señor Jesucristo\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Madrid:20270114T070000
+DTEND;TZID=Europe/Madrid:20270114T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Hilario\, Obispo\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Madrid:20270115T070000
+DTEND;TZID=Europe/Madrid:20270115T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Pablo\, Primer Ermitaño y Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Madrid:20270116T070000
+DTEND;TZID=Europe/Madrid:20270116T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Marcelo\, Papa y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-1000-II@misaenlatinbcn.com
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Madrid:20270117T100000
+DTEND;TZID=Europe/Madrid:20270117T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo II después de Epifanía\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Madrid:20270117T103000
+DTEND;TZID=Europe/Madrid:20270117T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo II después de Epifanía\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-1230-III@misaenlatinbcn.com
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Madrid:20270117T123000
+DTEND;TZID=Europe/Madrid:20270117T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo II después de Epifanía\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270118T000000Z
+DTSTART;TZID=Europe/Madrid:20270118T070000
+DTEND;TZID=Europe/Madrid:20270118T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Lunes en la semana II después de Epifanía\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=Europe/Madrid:20270119T070000
+DTEND;TZID=Europe/Madrid:20270119T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana II después de Epifanía\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=Europe/Madrid:20270120T070000
+DTEND;TZID=Europe/Madrid:20270120T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Ss. Fabián y Sebastián\, Mártires\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-1930-III@misaenlatinbcn.com
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=Europe/Madrid:20270120T193000
+DTEND;TZID=Europe/Madrid:20270120T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Ss. Fabián y Sebastián\, Mártires\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Madrid:20270121T070000
+DTEND;TZID=Europe/Madrid:20270121T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sta. Inés\, Virgen y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Madrid:20270122T070000
+DTEND;TZID=Europe/Madrid:20270122T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Ss. Vicente y Anastasio\, Mártires\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T070000
+DTEND;TZID=Europe/Madrid:20270123T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Raimundo de Peñafort\, Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1000-II@misaenlatinbcn.com
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Madrid:20270124T100000
+DTEND;TZID=Europe/Madrid:20270124T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo de Septuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Madrid:20270124T103000
+DTEND;TZID=Europe/Madrid:20270124T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo de Septuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-1230-III@misaenlatinbcn.com
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Madrid:20270124T123000
+DTEND;TZID=Europe/Madrid:20270124T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo de Septuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=Europe/Madrid:20270125T070000
+DTEND;TZID=Europe/Madrid:20270125T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Conversión de S. Pablo\, Apóstol\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270126T000000Z
+DTSTART;TZID=Europe/Madrid:20270126T070000
+DTEND;TZID=Europe/Madrid:20270126T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Policarpo\, Obispo y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=Europe/Madrid:20270127T070000
+DTEND;TZID=Europe/Madrid:20270127T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Juan Crisóstomo\, Obispo\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-1930-III@misaenlatinbcn.com
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=Europe/Madrid:20270127T193000
+DTEND;TZID=Europe/Madrid:20270127T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:S. Juan Crisóstomo\, Obispo\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=Europe/Madrid:20270128T070000
+DTEND;TZID=Europe/Madrid:20270128T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Pedro Nolasco\, Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Madrid:20270129T070000
+DTEND;TZID=Europe/Madrid:20270129T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Francisco de Sales\, Obispo\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T070000
+DTEND;TZID=Europe/Madrid:20270130T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sta. Martina\, Virgen y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-1000-II@misaenlatinbcn.com
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Madrid:20270131T100000
+DTEND;TZID=Europe/Madrid:20270131T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo de Sexagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Madrid:20270131T103000
+DTEND;TZID=Europe/Madrid:20270131T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo de Sexagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-1230-III@misaenlatinbcn.com
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Madrid:20270131T123000
+DTEND;TZID=Europe/Madrid:20270131T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo de Sexagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270201T000000Z
+DTSTART;TZID=Europe/Madrid:20270201T070000
+DTEND;TZID=Europe/Madrid:20270201T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Ignacio\, Obispo y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270202T000000Z
+DTSTART;TZID=Europe/Madrid:20270202T070000
+DTEND;TZID=Europe/Madrid:20270202T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Purificación de la Bienaventurada Virgen María\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270203T000000Z
+DTSTART;TZID=Europe/Madrid:20270203T070000
+DTEND;TZID=Europe/Madrid:20270203T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles en la semana de Sexagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-1930-III@misaenlatinbcn.com
+DTSTAMP:20270203T000000Z
+DTSTART;TZID=Europe/Madrid:20270203T193000
+DTEND;TZID=Europe/Madrid:20270203T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles en la semana de Sexagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270204-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270204T000000Z
+DTSTART;TZID=Europe/Madrid:20270204T070000
+DTEND;TZID=Europe/Madrid:20270204T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Andrés Corsini\, Obispo y Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Madrid:20270205T070000
+DTEND;TZID=Europe/Madrid:20270205T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sta. Águeda\, Virgen y Mártir\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Madrid:20270206T070000
+DTEND;TZID=Europe/Madrid:20270206T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Tito\, Obispo y Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-1000-II@misaenlatinbcn.com
+DTSTAMP:20270207T000000Z
+DTSTART;TZID=Europe/Madrid:20270207T100000
+DTEND;TZID=Europe/Madrid:20270207T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo de Quincuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270207T000000Z
+DTSTART;TZID=Europe/Madrid:20270207T103000
+DTEND;TZID=Europe/Madrid:20270207T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo de Quincuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-1230-III@misaenlatinbcn.com
+DTSTAMP:20270207T000000Z
+DTSTART;TZID=Europe/Madrid:20270207T123000
+DTEND;TZID=Europe/Madrid:20270207T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo de Quincuagésima\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=Europe/Madrid:20270208T070000
+DTEND;TZID=Europe/Madrid:20270208T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Juan de Mata\, Confesor\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270209T000000Z
+DTSTART;TZID=Europe/Madrid:20270209T070000
+DTEND;TZID=Europe/Madrid:20270209T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Cirilo\, Obispo de Alejandría\, Confesor y Doctor de la Iglesia\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270210-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270210T000000Z
+DTSTART;TZID=Europe/Madrid:20270210T070000
+DTEND;TZID=Europe/Madrid:20270210T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles de Ceniza\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270210-1930-III@misaenlatinbcn.com
+DTSTAMP:20270210T000000Z
+DTSTART;TZID=Europe/Madrid:20270210T193000
+DTEND;TZID=Europe/Madrid:20270210T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles de Ceniza\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270211T000000Z
+DTSTART;TZID=Europe/Madrid:20270211T070000
+DTEND;TZID=Europe/Madrid:20270211T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves después de Ceniza\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270212T000000Z
+DTSTART;TZID=Europe/Madrid:20270212T070000
+DTEND;TZID=Europe/Madrid:20270212T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Viernes después de Ceniza\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270213-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270213T000000Z
+DTSTART;TZID=Europe/Madrid:20270213T070000
+DTEND;TZID=Europe/Madrid:20270213T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado después de Ceniza\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1000-II@misaenlatinbcn.com
+DTSTAMP:20270214T000000Z
+DTSTART;TZID=Europe/Madrid:20270214T100000
+DTEND;TZID=Europe/Madrid:20270214T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270214T000000Z
+DTSTART;TZID=Europe/Madrid:20270214T103000
+DTEND;TZID=Europe/Madrid:20270214T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-1230-III@misaenlatinbcn.com
+DTSTAMP:20270214T000000Z
+DTSTART;TZID=Europe/Madrid:20270214T123000
+DTEND;TZID=Europe/Madrid:20270214T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270215T000000Z
+DTSTART;TZID=Europe/Madrid:20270215T070000
+DTEND;TZID=Europe/Madrid:20270215T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Lunes en la semana I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270216T000000Z
+DTSTART;TZID=Europe/Madrid:20270216T070000
+DTEND;TZID=Europe/Madrid:20270216T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270217T000000Z
+DTSTART;TZID=Europe/Madrid:20270217T070000
+DTEND;TZID=Europe/Madrid:20270217T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles de Témporas de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-1930-III@misaenlatinbcn.com
+DTSTAMP:20270217T000000Z
+DTSTART;TZID=Europe/Madrid:20270217T193000
+DTEND;TZID=Europe/Madrid:20270217T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles de Témporas de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270218-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270218T000000Z
+DTSTART;TZID=Europe/Madrid:20270218T070000
+DTEND;TZID=Europe/Madrid:20270218T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves en la semana I de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270219T000000Z
+DTSTART;TZID=Europe/Madrid:20270219T070000
+DTEND;TZID=Europe/Madrid:20270219T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Viernes de Témporas de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270220T000000Z
+DTSTART;TZID=Europe/Madrid:20270220T070000
+DTEND;TZID=Europe/Madrid:20270220T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado de Témporas de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-1000-II@misaenlatinbcn.com
+DTSTAMP:20270221T000000Z
+DTSTART;TZID=Europe/Madrid:20270221T100000
+DTEND;TZID=Europe/Madrid:20270221T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270221T000000Z
+DTSTART;TZID=Europe/Madrid:20270221T103000
+DTEND;TZID=Europe/Madrid:20270221T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-1230-III@misaenlatinbcn.com
+DTSTAMP:20270221T000000Z
+DTSTART;TZID=Europe/Madrid:20270221T123000
+DTEND;TZID=Europe/Madrid:20270221T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270222T000000Z
+DTSTART;TZID=Europe/Madrid:20270222T070000
+DTEND;TZID=Europe/Madrid:20270222T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Cátedra de San Pedro\, Apóstol\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270223-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270223T000000Z
+DTSTART;TZID=Europe/Madrid:20270223T070000
+DTEND;TZID=Europe/Madrid:20270223T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270224-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270224T000000Z
+DTSTART;TZID=Europe/Madrid:20270224T070000
+DTEND;TZID=Europe/Madrid:20270224T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:S. Matías\, Apóstol\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270224-1930-III@misaenlatinbcn.com
+DTSTAMP:20270224T000000Z
+DTSTART;TZID=Europe/Madrid:20270224T193000
+DTEND;TZID=Europe/Madrid:20270224T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:S. Matías\, Apóstol\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270225T000000Z
+DTSTART;TZID=Europe/Madrid:20270225T070000
+DTEND;TZID=Europe/Madrid:20270225T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves en la semana II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270226-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270226T000000Z
+DTSTART;TZID=Europe/Madrid:20270226T070000
+DTEND;TZID=Europe/Madrid:20270226T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Viernes en la semana II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270227-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Madrid:20270227T070000
+DTEND;TZID=Europe/Madrid:20270227T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado en la semana II de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-1000-II@misaenlatinbcn.com
+DTSTAMP:20270228T000000Z
+DTSTART;TZID=Europe/Madrid:20270228T100000
+DTEND;TZID=Europe/Madrid:20270228T104500
+SUMMARY:Misa rezada · Vallcarca
+LOCATION:Parròquia de Sant Jordi de Vallcarca\, Viaducte de Vallcarca\, 7\, 08023 Barcelona
+DESCRIPTION:Domingo III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-1030-IV@misaenlatinbcn.com
+DTSTAMP:20270228T000000Z
+DTSTART;TZID=Europe/Madrid:20270228T103000
+DTEND;TZID=Europe/Madrid:20270228T111500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Domingo III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-1230-III@misaenlatinbcn.com
+DTSTAMP:20270228T000000Z
+DTSTART;TZID=Europe/Madrid:20270228T123000
+DTEND;TZID=Europe/Madrid:20270228T134500
+SUMMARY:Misa cantada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Domingo III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270301T000000Z
+DTSTART;TZID=Europe/Madrid:20270301T070000
+DTEND;TZID=Europe/Madrid:20270301T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Lunes en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270302-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270302T000000Z
+DTSTART;TZID=Europe/Madrid:20270302T070000
+DTEND;TZID=Europe/Madrid:20270302T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Martes en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270303T000000Z
+DTSTART;TZID=Europe/Madrid:20270303T070000
+DTEND;TZID=Europe/Madrid:20270303T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Miércoles en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-1930-III@misaenlatinbcn.com
+DTSTAMP:20270303T000000Z
+DTSTART;TZID=Europe/Madrid:20270303T193000
+DTEND;TZID=Europe/Madrid:20270303T201500
+SUMMARY:Misa rezada · Sant Gervasi
+LOCATION:Capilla de Nuestra Señora de la Merced y San Pedro Apóstol\, C/ Laforja\, 21\, 08006 Barcelona
+DESCRIPTION:Miércoles en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270304T000000Z
+DTSTART;TZID=Europe/Madrid:20270304T070000
+DTEND;TZID=Europe/Madrid:20270304T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Jueves en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270305-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=Europe/Madrid:20270305T070000
+DTEND;TZID=Europe/Madrid:20270305T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Viernes en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-0700-IV@misaenlatinbcn.com
+DTSTAMP:20270306T000000Z
+DTSTART;TZID=Europe/Madrid:20270306T070000
+DTEND;TZID=Europe/Madrid:20270306T074500
+SUMMARY:Misa conventual · Argentona (Maresme)
+LOCATION:Monasterio del Oasis de Jesús Sacerdote\, C/ Oasis de Jesús Sacerdote\, s/n\, 08310 Argentona
+DESCRIPTION:Sábado en la semana III de Cuaresma\nConfirma siempre con la capilla.
+END:VEVENT
+END:VCALENDAR
