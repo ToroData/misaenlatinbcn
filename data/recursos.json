@@ -1,0 +1,480 @@
+{
+ "private": false,
+ "updated": "2026-12-18",
+ "items": [
+  {
+   "id": "jovenes-san-jose",
+   "name": "Jóvenes de San José",
+   "kind": "Caridad · Barcelona",
+   "tagline": "Jóvenes católicos que salen de noche a acompañar a quienes duermen en la calle",
+   "hook": "Tercer viernes de cada mes, 20:30 h: sal con ellos a la calle",
+   "cta": {
+    "label": "Escribir a Jóvenes de San José",
+    "url": "mailto:jovenesdesanjose@tekton.info"
+   },
+   "about": [
+    "Jóvenes de San José es una asociación católica de Barcelona que desde hace más de diez años sale a las calles para atender a las personas más necesitadas, en especial a quienes pasan la noche al raso.",
+    "Junto a las rondas, la asociación mantiene en Sentmenat el Hogar de San José, una casa de acogida para personas que salen de la calle y buscan una segunda oportunidad. Según contó Infovaticana en diciembre de 2024, vive en una casa de alquiler y ha abierto una campaña de donativos para comprar una propia. La asociación lo resume así: «no podemos convertir nuestro apostolado en el trabajo de una ONG».",
+    "La parroquia de Vallcarca acoge una de sus salidas: el tercer viernes de cada mes, a las 20:30, para la «atención y acompañamiento a las personas más necesitadas que pernoctan en las calles de la ciudad»."
+   ],
+   "highlights": [
+    {
+     "title": "Salida mensual desde Vallcarca",
+     "text": "Tercer viernes de cada mes a las 20:30. Contacto en la parroquia: Rafa, 686 079 115.",
+     "url": "#boletin-II"
+    },
+    {
+     "title": "Hogar de San José (Sentmenat)",
+     "text": "Casa de acogida para personas que dejan la calle. Para colaborar: 649 873 833 o jovenesdesanjose@tekton.info."
+    }
+   ],
+   "links": [
+    {
+     "label": "Web de la asociación",
+     "url": "https://jovenesdesanjose.org/"
+    },
+    {
+     "label": "Reportaje de Infovaticana (2024)",
+     "url": "https://infovaticana.com/2024/12/28/jovenes-e-hijos-de-san-jose-acoge-a-personas-que-estan-en-situacion-de-calle/"
+    }
+   ],
+   "og": "https://jovenesdesanjose.org/",
+   "photos": [
+    {
+     "src": "media/recursos/jovenes-san-jose/f-427f1f9991.webp",
+     "caption": "Jóvenes de San José – Asociación benéfica católica en Barcelona",
+     "credit": "jovenesdesanjose.org",
+     "page": "https://jovenesdesanjose.org/",
+     "orig": "https://jovenesdesanjose.org/wp-content/uploads/2012/10/con-el-cardenal.jpg"
+    },
+    {
+     "src": "media/recursos/jovenes-san-jose/f-f93d87c4e4.webp",
+     "caption": "Cartel de la salida mensual",
+     "credit": "Parroquia de Vallcarca",
+     "page": "#boletin-II",
+     "orig": "content/boletines/II/2026-12/media/jovenes-de-san-jose.webp"
+    }
+   ],
+   "note": "Información del boletín de la parroquia de Vallcarca y de la prensa citada; la foto principal es la que la asociación publica en su web."
+  },
+  {
+   "id": "tekton-yt",
+   "name": "Tekton",
+   "kind": "Canal de YouTube",
+   "tagline": "Canal católico español de evangelización bajo el patronazgo de San José",
+   "hook": "Suscríbete y acompaña a Tekton con tu oración",
+   "cta": {
+    "label": "Ver el canal en YouTube",
+    "url": "https://www.youtube.com/@TektonTekton"
+   },
+   "about": [
+    "Tekton es un canal católico de YouTube con sede en España, activo desde noviembre de 2015. Su objetivo, según su descripción oficial, es «extender el mensaje del Evangelio y hacer llegar el mensaje de la Iglesia y del Romano Pontífice a todos los puntos de la tierra».",
+    "El nombre procede del griego: «Tekton es la palabra griega con la que se definió el oficio de San José y de Jesucristo». Se traduce como carpintero, pero también como arquitecto o constructor, y por eso el canal tiene a San José como patrón.",
+    "El proyecto lo sostiene un número reducido de voluntarios. A quienes lo siguen les piden ante todo oraciones y, si pueden, apoyo a través de Patreon o PayPal."
+   ],
+   "highlights": [
+    {
+     "title": "San José, patrón del canal",
+     "text": "El nombre Tekton alude al oficio de San José y de Jesucristo, y el canal se ha puesto bajo su patronazgo.",
+     "url": "https://www.youtube.com/@TektonTekton"
+    },
+    {
+     "title": "Oración y apoyo",
+     "text": "Lo que más piden es oración. Quien quiera colaborar económicamente puede hacerlo por Patreon o PayPal.",
+     "url": "https://www.patreon.com/CTtekton"
+    },
+    {
+     "title": "Páginas Contrarrevolucionarias",
+     "text": "El canal enlaza a esta web de libros.",
+     "url": "https://paginascontrarrevolucionarias.com"
+    },
+    {
+     "title": "Canal de WhatsApp",
+     "text": "Canal de WhatsApp de Tekton enlazado desde YouTube.",
+     "url": "https://whatsapp.com/channel/0029VaFTvNYHrDZmKDcJLR3I"
+    }
+   ],
+   "links": [
+    {
+     "label": "Canal de YouTube",
+     "url": "https://www.youtube.com/@TektonTekton"
+    },
+    {
+     "label": "Patreon",
+     "url": "https://www.patreon.com/CTtekton"
+    },
+    {
+     "label": "Donar por PayPal",
+     "url": "https://www.paypal.com/donate?campaign_id=BTK6KL8FCEJGE"
+    },
+    {
+     "label": "Libros: Páginas Contrarrevolucionarias",
+     "url": "https://paginascontrarrevolucionarias.com"
+    },
+    {
+     "label": "Web",
+     "url": "https://web.tekton.info/"
+    },
+    {
+     "label": "Canal de WhatsApp",
+     "url": "https://whatsapp.com/channel/0029VaFTvNYHrDZmKDcJLR3I"
+    }
+   ],
+   "photos": [],
+   "youtube": {
+    "channel_id": "UCpz8zcDjlE_85eT4vG1CD4Q",
+    "url": "https://www.youtube.com/@TektonTekton",
+    "stats": {
+     "subscribers": 1410000,
+     "videos": 11765,
+     "views": 397839346,
+     "joined": "2015-11-24",
+     "country": "España",
+     "as_of": "2026-12-18"
+    },
+    "history": [
+     {
+      "d": "2026-12-14",
+      "s": 1410000,
+      "v": 11762,
+      "w": 397461963
+     },
+     {
+      "d": "2026-12-16",
+      "s": 1410000,
+      "v": 11764,
+      "w": 397657629
+     },
+     {
+      "d": "2026-12-17",
+      "s": 1410000,
+      "v": 11764,
+      "w": 397756192
+     },
+     {
+      "d": "2026-12-18",
+      "s": 1410000,
+      "v": 11765,
+      "w": 397839346
+     }
+    ],
+    "videos": [
+     {
+      "id": "Qa0qIKay3Eo",
+      "title": "«La Virgen María NO es una VIRGEN»: respuesta con la Biblia en la mano",
+      "url": "https://www.youtube.com/watch?v=Qa0qIKay3Eo",
+      "published": "2026-12-17",
+      "views": 5644,
+      "thumb": "media/recursos/tekton-yt/v-Qa0qIKay3Eo.webp"
+     },
+     {
+      "id": "OlE-0peB26s",
+      "title": "León XIV y la profecía de San Malaquías: ¿es «Pedro Romano» el último papa?",
+      "url": "https://www.youtube.com/watch?v=OlE-0peB26s",
+      "published": "2026-12-16",
+      "views": 18775,
+      "thumb": "media/recursos/tekton-yt/v-OlE-0peB26s.webp"
+     },
+     {
+      "id": "pGZcEVDunjc",
+      "title": "TODA LA VERDAD sobre los HERALDOS DEL EVANGELIO: 9 años intervenidos y nadie les dijo por qué",
+      "url": "https://www.youtube.com/watch?v=pGZcEVDunjc",
+      "published": "2026-12-15",
+      "views": 22217,
+      "thumb": "media/recursos/tekton-yt/v-pGZcEVDunjc.webp"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paginas-contrarrevolucionarias",
+   "name": "Páginas Contrarrevolucionarias",
+   "kind": "Editorial",
+   "tagline": "Editorial católica de historia de la Iglesia, espiritualidad, mariología y apologética",
+   "hook": "Empieza por su guía de lectura gratuita en siete pasos",
+   "cta": {
+    "label": "Ver el catálogo",
+    "url": "https://paginascontrarrevolucionarias.com/collections/libros-catolicos"
+   },
+   "about": [
+    "Páginas Contrarrevolucionarias es el sello editorial de la Asociación Benéfica Familia de San José, vinculada al canal de YouTube Tekton, al que la web enlaza junto a sus redes sociales (productoratekton). La dirige Marcos Vera Pérez, que preside la asociación y firma los artículos del blog. La editorial declara que «no es un negocio» y que lo recaudado en su tienda se destina a los pobres.",
+    "Su catálogo se reparte en cuatro áreas: historia de la Iglesia, espiritualidad católica, mariología y apologética y doctrina. Publica libros en papel, opúsculos, libros electrónicos y audiolibros de descarga inmediata, además de un misal de mano para la Misa tradicional en latín y español. Según su web, elige obras por su valor formativo, doctrinal, histórico o espiritual y recupera textos católicos clásicos «que hacían falta en español y no eran fáciles de encontrar».",
+    "Entre sus autores figuran el P. Gabriel Calvo Zarraute, Mons. Alberto José González Chaves y el propio Marcos Vera, junto a reediciones de san Pío X, san Antonio María Claret, el P. A. Hillaire o Mons. Juan Straubinger. Su objetivo declarado es ofrecer «menos ruido y más contenido que merezca la pena conservar en una biblioteca católica». Envía a España y Europa y atiende pedidos de parroquias, grupos y librerías."
+   ],
+   "highlights": [
+    {
+     "title": "Guía de lectura: por dónde empezar",
+     "text": "Guía gratuita en PDF, «Siete pasos, en orden, para formarse de verdad»: propone un libro para cada paso, explica por qué ocupa ese lugar e incluye una advertencia sobre cómo leer un libro doctrinal. Sigue un orden de formación: primero lo que sostiene el alma, después lo que la defiende y por último lo que la sitúa en la historia; se recibe al dejar un correo electrónico.",
+     "url": "https://paginascontrarrevolucionarias.com/pages/guia-de-lectura"
+    },
+    {
+     "title": "La Misa tradicional en latín",
+     "text": "Página temática que explica cómo seguir la Misa tradicional, sus partes, por qué se celebra en latín y qué misal conviene tener. La editorial publica además un misal de mano con el ordinario en latín y español.",
+     "url": "https://paginascontrarrevolucionarias.com/pages/misa-tradicional"
+    },
+    {
+     "title": "Nuestros temas",
+     "text": "Doce páginas que exponen lo esencial de cada asunto en orden, con fuentes y enlaces a artículos y libros: catecismo, apologética, historia de la Iglesia, cómo leer la Biblia, la noche oscura del alma, santo Tomás de Aquino, María Corredentora, masonería, comunismo y Garabandal, entre otros.",
+     "url": "https://paginascontrarrevolucionarias.com/pages/nuestros-temas"
+    },
+    {
+     "title": "Novedad: Catecismo Mayor de San Pío X",
+     "text": "Edición de estudio del catecismo de 1905, con el texto íntegro cotejado con el original italiano y repartido en 52 domingos, cada uno con una infografía que resume la lección.",
+     "url": "https://paginascontrarrevolucionarias.com/products/catecismo-mayor-de-san-pio-x"
+    }
+   ],
+   "links": [
+    {
+     "label": "Catálogo de libros",
+     "url": "https://paginascontrarrevolucionarias.com/collections/libros-catolicos"
+    },
+    {
+     "label": "Guía de lectura gratuita",
+     "url": "https://paginascontrarrevolucionarias.com/pages/guia-de-lectura"
+    },
+    {
+     "label": "Quiénes somos",
+     "url": "https://paginascontrarrevolucionarias.com/pages/quienes-somos"
+    },
+    {
+     "label": "Autores",
+     "url": "https://paginascontrarrevolucionarias.com/pages/nuestros-autores"
+    },
+    {
+     "label": "Blog",
+     "url": "https://paginascontrarrevolucionarias.com/blogs/blog-de-paginas-contrarrevolucionarias"
+    },
+    {
+     "label": "Canal de YouTube Tekton",
+     "url": "https://www.youtube.com/@tektontekton"
+    },
+    {
+     "label": "Hazte socio de Familia de San José",
+     "url": "https://www.tekton.info/hazte-socio/"
+    },
+    {
+     "label": "Envíos y preguntas frecuentes",
+     "url": "https://paginascontrarrevolucionarias.com/pages/envios-y-preguntas-frecuentes"
+    }
+   ],
+   "photos": [
+    {
+     "src": "media/recursos/paginas-contrarrevolucionarias/f-7cc04394ea.webp",
+     "caption": "Preventa de «La batalla final sobre el matrimonio y la familia»",
+     "credit": "Páginas Contrarrevolucionarias",
+     "page": "https://paginascontrarrevolucionarias.com/",
+     "orig": "https://paginascontrarrevolucionarias.com/cdn/shop/files/banner-preventa-la-batalla-final.jpg?v=1796936220&width=2000"
+    },
+    {
+     "src": "media/recursos/paginas-contrarrevolucionarias/f-f0eb97ef30.webp",
+     "caption": "Portada de la guía de lectura gratuita en siete pasos",
+     "credit": "Páginas Contrarrevolucionarias",
+     "page": "https://paginascontrarrevolucionarias.com/pages/guia-de-lectura",
+     "orig": "https://cdn.shopify.com/s/files/1/1005/0063/5990/files/guia-de-lectura-portada.jpg"
+    },
+    {
+     "src": "media/recursos/paginas-contrarrevolucionarias/f-114753c64f.webp",
+     "caption": "Misal de mano de la Misa tradicional en latín y español",
+     "credit": "Páginas Contrarrevolucionarias",
+     "page": "https://paginascontrarrevolucionarias.com/products/misal-de-la-misa-tradicional-en-latin-y-espanol",
+     "orig": "https://cdn.shopify.com/s/files/1/1005/0063/5990/files/misal-portada.jpg?v=1789333404"
+    },
+    {
+     "src": "media/recursos/paginas-contrarrevolucionarias/f-4b41ec08dc.webp",
+     "caption": "Edición de estudio del Catecismo Mayor de San Pío X",
+     "credit": "Páginas Contrarrevolucionarias",
+     "page": "https://paginascontrarrevolucionarias.com/products/catecismo-mayor-de-san-pio-x",
+     "orig": "https://cdn.shopify.com/s/files/1/1005/0063/5990/files/catecismo-mayor-san-pio-x-portada.jpg?v=1796844280"
+    }
+   ],
+   "books": [
+    {
+     "title": "La batalla final sobre el matrimonio y la familia",
+     "author": "P. Gabriel Calvo Zarraute (prólogo del P. Charles Theodore Murr)",
+     "url": "https://paginascontrarrevolucionarias.com/products/la-batalla-final-sobre-el-matrimonio-y-la-familia",
+     "price": "25,00 € (preventa; envío a partir del 8 de enero)",
+     "description": "Reúne en un volumen la teología y el derecho canónico del sacramento del matrimonio, los discursos de Pío XII a los recién casados y un examen de la exhortación «Amoris laetitia». La tercera parte trata los «dubia», la convivencia antes del matrimonio y la condena de la «moral de situación».",
+     "published": "2026-12-10",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-0f21afcbfe.webp"
+    },
+    {
+     "title": "Catecismo Mayor de San Pío X",
+     "author": "San Pío X (edición, introducción y notas de Marcos Vera Pérez)",
+     "url": "https://paginascontrarrevolucionarias.com/products/catecismo-mayor-de-san-pio-x",
+     "price": "30,00 €",
+     "description": "Edición de estudio del catecismo en preguntas y respuestas que san Pío X publicó en 1905, con el texto íntegro cotejado con el original italiano y repartido en 52 domingos. Cada lección lleva una infografía y cada pregunta remite al Catecismo de Trento y al compendio «Credo» de Schneider; las notas señalan dónde ha cambiado la legislación de la Iglesia desde 1905.",
+     "published": "2026-12-09",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-4b41ec08dc.webp"
+    },
+    {
+     "title": "Respeto a los templos",
+     "author": "San Antonio María Claret (edición de Marcos Vera Pérez)",
+     "url": "https://paginascontrarrevolucionarias.com/products/respeto-a-los-templos",
+     "price": "2,00 € (libro electrónico)",
+     "description": "Opúsculo de san Antonio María Claret sobre la reverencia que se debe a la casa de Dios, donde Jesucristo está presente en el sagrario. Parte de la expulsión de los mercaderes del Templo y se apoya en el ejemplo de los hebreos, las leyes españolas contra la irreverencia en las iglesias y la Escritura. Recoge el texto íntegro de 1860 con 27 notas del editor.",
+     "published": "2026-12-03",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-64d1d211b6.webp"
+    },
+    {
+     "title": "San Juan de la Cruz. El doctor de la mística",
+     "author": "Rafael Moreno Domínguez (prólogo del P. Gabriel Calvo Zarraute)",
+     "url": "https://paginascontrarrevolucionarias.com/products/san-juan-de-la-cruz-el-doctor-de-la-mistica",
+     "price": "30,00 € (libro electrónico: 9,99 €)",
+     "description": "Biografía espiritual del santo carmelita, contada a partir de los testimonios de quienes lo conocieron. Expone también su doctrina: la noche oscura, la fe, la oración, el desasimiento y el amor que une con Dios. Tiene 640 páginas.",
+     "published": "2026-11-01",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-b337781b2f.webp"
+    },
+    {
+     "title": "La religión demostrada",
+     "author": "P. A. Hillaire (traducción de Mons. Agustín Piaggio)",
+     "url": "https://paginascontrarrevolucionarias.com/products/la-religion-demostrada",
+     "price": "30,00 €",
+     "description": "Obra de apologética que responde con razones por qué se es cristiano y católico. A lo largo de 682 páginas enlaza cinco verdades: la existencia de Dios, el alma espiritual e inmortal, la necesidad de una religión, la divinidad del cristianismo y la Iglesia católica como su única depositaria.",
+     "published": "2026-10-20",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-c12f544441.webp"
+    },
+    {
+     "title": "Introducción a la Sagrada Escritura",
+     "author": "P. Gabriel Calvo Zarraute (prólogo de Mn. Jaime Mercant Simó)",
+     "url": "https://paginascontrarrevolucionarias.com/products/introduccion-a-la-sagrada-escritura",
+     "price": "30,00 €",
+     "description": "Ofrece «fundamentos teológicos para una comprensión católica de la Biblia» y responde a las preguntas previas a su lectura, como quién escribió los textos o cómo un libro escrito por hombres puede ser palabra de Dios. Son 512 páginas en doce lecciones e incluye cinco documentos del Magisterio completos.",
+     "published": "2026-09-21",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-dbff31e0e6.webp"
+    },
+    {
+     "title": "Misal de la Misa tradicional en latín y español",
+     "author": "Néstor Bailón Díaz",
+     "url": "https://paginascontrarrevolucionarias.com/products/misal-de-la-misa-tradicional-en-latin-y-espanol",
+     "price": "18,00 €",
+     "description": "Misal de mano con el ordinario de la Misa tradicional, con «latín y español enfrentados, a todo color y con imágenes». Las rúbricas en rojo indican lo que hacen el sacerdote y los fieles, y unas siluetas, cuándo estar de pie, de rodillas o sentado. Abarca desde las oraciones al pie del altar hasta el último Evangelio; no incluye los propios de cada día.",
+     "published": "2026-09-13",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-114753c64f.webp"
+    },
+    {
+     "title": "Karl Marx y las raíces satánicas del comunismo",
+     "author": "Richard Wurmbrand",
+     "url": "https://paginascontrarrevolucionarias.com/products/karl-marx-y-las-raices-satanicas-del-comunismo",
+     "price": "17,00 €",
+     "description": "Investigación del pastor rumano Richard Wurmbrand (1909-2001), que pasó catorce años en las cárceles comunistas, sobre los escritos juveniles de Karl Marx, poemas y cartas incluidos. Recorre la documentación desde la juventud de Marx hasta las consecuencias del sistema que fundó. La editorial lo propone para apologética, formación de jóvenes y catequesis de adultos.",
+     "published": "2026-09-09",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-62db7e5c00.webp"
+    },
+    {
+     "title": "Espiritualidad Bíblica",
+     "author": "Mons. Dr. Juan Straubinger (estudio preliminar del P. Gabriel Calvo Zarraute)",
+     "url": "https://paginascontrarrevolucionarias.com/products/espiritualidad-biblica",
+     "price": "20,00 €",
+     "description": "Meditaciones y estudios sobre la Sagrada Escritura en capítulos breves, pensados como «puntos de meditación» para orar con la Biblia. Se organiza en cuatro partes: Espíritu y Vida, Hacia el Padre, El Misterio del Hijo y Escatología.",
+     "published": "2026-09-06",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-dd2df76a4a.webp"
+    },
+    {
+     "title": "El Cántico espiritual del sacerdote",
+     "author": "Mons. Alberto José González Chaves",
+     "url": "https://paginascontrarrevolucionarias.com/products/el-cantico-espiritual-del-sacerdote",
+     "price": "17,00 €",
+     "description": "Meditación sobre la identidad, la vida interior y la misión del sacerdote a través de las canciones del «Cántico espiritual» de san Juan de la Cruz, nacida de un retiro predicado en Fátima. Se dirige sobre todo a sacerdotes y seminaristas, aunque invita también a religiosos y laicos. Cada capítulo se lee por separado, para un retiro o para la oración diaria.",
+     "published": "2026-06-09",
+     "image": "media/recursos/paginas-contrarrevolucionarias/b-90dc57b3fb.webp"
+    }
+   ],
+   "shop": {
+    "base": "https://paginascontrarrevolucionarias.com",
+    "count": 10,
+    "exclude": [
+     "talmud",
+     "tarjeta",
+     "regalo",
+     "gift",
+     "pack"
+    ],
+    "exclude_note": "Fuera de la portada: productos que no son libros y «El Talmud desenmascarado» (decisión editorial pendiente)."
+   }
+  },
+  {
+   "id": "tekton-web",
+   "name": "Tekton.info",
+   "kind": "Web",
+   "tagline": "Portal católico de Tekton con noticias, santo y Evangelio del día y formación en la fe",
+   "hook": "Lee el Evangelio del día y pon a prueba tu fe con el Trivial",
+   "cta": {
+    "label": "Entrar en tekton.info",
+    "url": "https://www.tekton.info/"
+   },
+   "about": [
+    "Tekton.info es la web del Centro Televisivo Tekton, el medio de evangelización conocido sobre todo por su canal de YouTube. La propia web se presenta como un sitio de «noticias católicas, santo y evangelio del día».",
+    "Sus entradas combinan el santo y el Evangelio de cada jornada con artículos de espiritualidad y piedad práctica (el Rosario, el agua bendita, los sacramentales), relatos de milagros eucarísticos y noticias sobre la Iglesia y el Papa. El dominio web.tekton.info aloja el archivo de artículos, entre ellos series de apologética.",
+    "La web incluye una página para hacer donativos con la que se sostiene la labor de Tekton."
+   ],
+   "highlights": [
+    {
+     "title": "Trivial Católico (juego)",
+     "text": "Juego de preguntas y respuestas sobre la fe y las celebraciones del año litúrgico. Una de sus entregas lo presenta así: «Te presento un juego de preguntas y respuestas relacionado con la celebración católica del Domingo de Ramos».",
+     "url": "https://www.tekton.info/category/conoce-tu-fe/trivial-catolico/"
+    },
+    {
+     "title": "Santo y Evangelio del día",
+     "text": "Cada día la web publica la vida del santo del día y la lectura del Evangelio con su cita bíblica.",
+     "url": "https://www.tekton.info/"
+    },
+    {
+     "title": "Noticias cristianas",
+     "text": "Sección de actualidad de la Iglesia y del Papa.",
+     "url": "https://www.tekton.info/noticias-cristianas/"
+    },
+    {
+     "title": "Espiritualidad",
+     "text": "Artículos de vida espiritual y devoción, desde el Rosario hasta los milagros eucarísticos.",
+     "url": "https://www.tekton.info/category/videos-sobre-espiritualidad/"
+    },
+    {
+     "title": "Aprende a defender tu fe católica con la Biblia",
+     "text": "Serie de apologética por capítulos en web.tekton.info; uno de ellos trata la intercesión de los santos.",
+     "url": "https://web.tekton.info/la-intercesion-de-los-santos/"
+    },
+    {
+     "title": "Hacer caridad",
+     "text": "Página de donativos para colaborar económicamente con Tekton.",
+     "url": "https://www.tekton.info/hacer-caridad/"
+    }
+   ],
+   "links": [
+    {
+     "label": "Web oficial",
+     "url": "https://www.tekton.info/"
+    },
+    {
+     "label": "Archivo de artículos (web.tekton.info)",
+     "url": "https://web.tekton.info/"
+    },
+    {
+     "label": "Trivial Católico",
+     "url": "https://www.tekton.info/category/conoce-tu-fe/trivial-catolico/"
+    },
+    {
+     "label": "Blogs",
+     "url": "https://www.tekton.info/category/blogs/"
+    },
+    {
+     "label": "Hacer un donativo",
+     "url": "https://www.tekton.info/hacer-caridad/"
+    },
+    {
+     "label": "Canal de YouTube",
+     "url": "https://www.youtube.com/@TektonTekton"
+    }
+   ],
+   "photos": [
+    {
+     "src": "media/recursos/tekton-web/f-45414f40c6.webp",
+     "caption": "Tekton: noticias católicas, santo y evangelio del día",
+     "credit": "tekton.info",
+     "page": "https://www.tekton.info/",
+     "orig": "https://www.tekton.info/wp-content/uploads/2026/10/og-portada-tekton-1.jpg"
+    }
+   ],
+   "og": "https://www.tekton.info/"
+  }
+ ]
+}
